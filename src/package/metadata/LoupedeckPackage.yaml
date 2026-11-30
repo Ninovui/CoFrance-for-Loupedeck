@@ -1,0 +1,17 @@
+type: plugin4
+name: CoFrance
+displayName: CoFrance
+description: Controls the CoFrance radar screen in EuroScope.
+pluginFileName: CoFrancePlugin.dll
+version: 1.0.0
+author: Community plugin, actions after CoFranceStreamDeck
+copyright: ""
+pluginFolderWin: win
+supportedDevices:
+    - LoupedeckCtFamily
+    - LoupedeckExtendedFamily
+minimumLoupedeckVersion: 6.4
+license: MIT
+licenseUrl: https://opensource.org/licenses/MIT
+supportPageUrl: https://github.com/Ninovui/CoFrance-for-Loupedeck
+homePageUrl: https://github.com/Ninovui/CoFrance-for-Loupedeck
